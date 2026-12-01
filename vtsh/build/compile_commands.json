@@ -1,0 +1,12 @@
+[
+{
+  "directory": "/home/maksim/os-course/lab/vtsh/build/bin",
+  "command": "/usr/bin/cc  -I/home/maksim/os-course/lab/vtsh/bin/. -I/home/maksim/os-course/lab/vtsh/lib/.  -o CMakeFiles/vtsh.dir/main.c.o -c /home/maksim/os-course/lab/vtsh/bin/main.c",
+  "file": "/home/maksim/os-course/lab/vtsh/bin/main.c"
+},
+{
+  "directory": "/home/maksim/os-course/lab/vtsh/build/lib",
+  "command": "/usr/bin/cc  -I/home/maksim/os-course/lab/vtsh/lib/.  -o CMakeFiles/libvtsh.dir/vtsh.c.o -c /home/maksim/os-course/lab/vtsh/lib/vtsh.c",
+  "file": "/home/maksim/os-course/lab/vtsh/lib/vtsh.c"
+}
+]

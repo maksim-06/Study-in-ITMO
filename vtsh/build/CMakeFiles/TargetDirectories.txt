@@ -1,0 +1,8 @@
+/home/maksim/os-course/lab/vtsh/build/CMakeFiles/edit_cache.dir
+/home/maksim/os-course/lab/vtsh/build/CMakeFiles/rebuild_cache.dir
+/home/maksim/os-course/lab/vtsh/build/bin/CMakeFiles/vtsh.dir
+/home/maksim/os-course/lab/vtsh/build/bin/CMakeFiles/edit_cache.dir
+/home/maksim/os-course/lab/vtsh/build/bin/CMakeFiles/rebuild_cache.dir
+/home/maksim/os-course/lab/vtsh/build/lib/CMakeFiles/libvtsh.dir
+/home/maksim/os-course/lab/vtsh/build/lib/CMakeFiles/edit_cache.dir
+/home/maksim/os-course/lab/vtsh/build/lib/CMakeFiles/rebuild_cache.dir
